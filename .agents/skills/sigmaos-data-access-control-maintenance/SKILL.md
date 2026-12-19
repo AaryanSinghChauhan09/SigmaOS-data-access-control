@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-access-control-maintenance
-description: Maintain SigmaOS-data-access-control (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-data-access-control (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-data-access-control Maintenance & Parity Skill
