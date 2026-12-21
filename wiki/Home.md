@@ -1,10 +1,10 @@
 # SigmaOS-data-access-control
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-sharing
 
 ## Overview
 
-`SigmaOS-data-access-control` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-access-control` — Scaffold stub — consolidated into SigmaOS-data-sharing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
