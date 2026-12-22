@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Scaffold stub — consolidated into SigmaOS-data-sharing.
+- **Description:** Scaffold stub — consolidated into SigmaOS-data-sharing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-access-control` · Version `0.1.0` · Kind `data_engineering` · Category `Data Engineering`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
