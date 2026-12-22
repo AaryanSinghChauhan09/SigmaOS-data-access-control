@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-data-sharing
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-access-control`
 - **Maturity:** Implemented
 - **Language:** rust
 
